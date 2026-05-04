@@ -21,3 +21,10 @@ npx skills@latest add saikojosh/skills/rubber-ducker
 ## Available Skills
 
 - **rubber-ducker** — Interactive rubber ducking to think through problems methodically without direct answers.
+
+## Contributing
+
+- We use Node.js/npm for development. Install dependencies with `npm install`.
+- We use Prettier for code formatting and Husky for pre-commit hooks.
+- To add a new skill, create a new directory under `skills/` with the skill's name and implement the required files.
+- To symlink skills from this local repository for all agents on your system, run: `npx skills@latest add ./ -g` and follow the instructions.
