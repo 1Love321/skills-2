@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Husky generated internals
+.husky/_/
+
+# macOS
+.DS_Store
